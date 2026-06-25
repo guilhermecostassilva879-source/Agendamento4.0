@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Agendamento Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📚 Agendamento Escolar</h1>
+        <p>Organização de Horários e Recursos para Professores e Coordenadores</p>
+    </header>
+
+    <main>
+        <div class="calendario-container">
+            <label for="data-agendamento">📅 Selecione a Data:</label>
+            <input type="date" id="data-agendamento" class="input-data">
+        </div>
+
+        <section class="turno turno-manhã">
+            <h2>☀️ Turno da Manhã</h2>
+            <div id="manhã-aulas" class="aulas-container"></div>
+        </section>
+
+        <section class="turno turno-tarde">
+            <h2>🌅 Turno da Tarde</h2>
+            <div id="tarde-aulas" class="aulas-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <button id="btn-salvar" class="btn-salvar">Salvar Todas as Alterações</button>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>

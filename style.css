@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Estilização do Container do Calendário */
+.calendario-container {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    padding: 1.2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 0.5rem;
+}
+
+.calendario-container label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1e3c72;
+}
+
+.input-data {
+    padding: 0.6rem 1.2rem;
+    font-size: 1.1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    color: #333;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-data:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 8px rgba(30, 60, 114, 0.2);
+}
+
+.turno {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.turno-manhã {
+    border-top: 5px solid #4a90d9;
+}
+
+.turno-tarde {
+    border-top: 5px solid #ff8c42;
+}
+
+.turno h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.turno-manhã h2 {
+    color: #4a90d9;
+}
+
+.turno-tarde h2 {
+    color: #ff8c42;
+}
+
+.aulas-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card-aula {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1rem;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.card-aula:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-color: #4a90d9;
+}
+
+.turno-tarde .card-aula:hover {
+    border-color: #ff8c42;
+}
+
+.aula-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.aula-titulo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.aula-select {
+    padding: 0.5rem 1rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background: white;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.aula-select:focus {
+    outline: none;
+    border-color: #4a90d9;
+}
+
+.turno-tarde .aula-select:focus {
+    border-color: #ff8c42;
+}
+
+.aula-textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: 'Segoe UI', sans-serif;
+    resize: vertical;
+    background: white;
+    transition: border-color 0.3s;
+}
+
+.aula-textarea:focus {
+    outline: none;
+    border-color: #4a90d9;
+}
+
+.turno-tarde .aula-textarea:focus {
+    border-color: #ff8c42;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #f8f9fa;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.btn-salvar {
+    background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-salvar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(90deg, #2a5298 0%, #3d6ab8 100%);
+}
+
+.btn-salvar:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .turno {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1.5rem;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    header p {
+        font-size: 0.9rem;
+    }
+
+    .calendario-container {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .input-data {
+        width: 100%;
+    }
+    
+    .aula-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .aula-titulo {
+        text-align: center;
+    }
+    
+    .btn-salvar {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        width: 90%;
+        max-width: 400px;
+    }
+}
